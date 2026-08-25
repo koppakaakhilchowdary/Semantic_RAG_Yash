@@ -9,12 +9,12 @@ applications:
     env:
       CAP_LOCAL_API_URL: "https://677f844atrial-dev-rag-cap-app-srv.cfapps.us10-001.hana.ondemand.com/odata/v4/rag"
       HANA_ADDRESS: "b00bff74-de44-447d-9878-742947060c2a.hna1.prod-us10.hanacloud.ondemand.com"
-      HANA_PASSWORD: "Shiva@123"
+      HANA_PASSWORD: "Hana password here"
       PIP_NO_CACHE_DIR: "true"
-      AICORE_CLIENT_ID: "sb-ec3cf672-0936-4ff1-9c40-7d5788e41917!b596482|aicore!b164"
-      AICORE_CLIENT_SECRET: "be4bb587-537f-4d76-af3f-37f47ba7e634$dbiiz5sBpZm2StGO7z0CLH1l_5kaVosF14ugkZmOUDA="
-      AICORE_AUTH_URL: "https://joule-sqkpe64x.authentication.us10.hana.ondemand.com/oauth/token"
-      AICORE_BASE_URL: "https://api.ai.prod.us-east-1.aws.ml.hana.ondemand.com/v2"
+      AICORE_CLIENT_ID: "Your AI Core Client ID here"
+      AICORE_CLIENT_SECRET: "Paste your AI Core Client Secret here"
+      AICORE_AUTH_URL: "Paste the AI Core Auth URL /oauth/token"
+      AICORE_BASE_URL: "Base URL here. /v2"
       AICORE_RESOURCE_GROUP: "default"
     services:
       - rag-cap-app-auth
